@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meta-reels-direct"
+version = "0.1.0"
+description = "Zero-middleware Python library and CLI for direct local MP4 Instagram Reels (incl. Trial Reels) and Facebook Page Reels via Meta Graph API v22+."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Korzgun" }]
+keywords = ["instagram", "facebook", "reels", "meta", "graph-api", "video-automation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+meta-reels = "meta_reels_direct.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Korzgun/meta-reels-direct"
+Repository = "https://github.com/Korzgun/meta-reels-direct"
+Issues = "https://github.com/Korzgun/meta-reels-direct/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
