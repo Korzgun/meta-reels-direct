@@ -1,5 +1,7 @@
 # meta-reels-direct
 
+**[English](README.md) · [Türkçe](README.tr.md)**
+
 Zero-middleware Python library and CLI for publishing **local `.mp4` files** directly as **Instagram Reels** (including **Trial Reels**) and **Facebook Page Reels** using Meta's official Graph API `v22.0+` resumable upload endpoints (`rupload.facebook.com`).
 
 No S3 buckets, no public video hosting URLs, and no third-party SaaS scheduling middleware required.
